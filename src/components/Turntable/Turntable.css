@@ -1,0 +1,35 @@
+.turntable {
+  position: relative;
+  width: clamp(200px, 58vw, 280px);
+  aspect-ratio: 1;
+}
+
+.turntable__play-btn {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text);
+  background: rgba(20, 20, 22, 0.5);
+  backdrop-filter: blur(20px) saturate(160%);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+  opacity: 0.9;
+  transition: opacity 0.2s ease, transform 0.15s ease, background 0.2s ease;
+}
+
+.turntable__play-btn:hover {
+  opacity: 1;
+  background: rgba(30, 30, 32, 0.68);
+}
+
+.turntable__play-btn:active {
+  transform: scale(0.94);
+}

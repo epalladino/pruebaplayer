@@ -1,0 +1,41 @@
+.player-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+}
+
+.player-controls__btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  background: transparent;
+  color: var(--text-secondary);
+  transition: color 0.15s ease, transform 0.15s ease;
+}
+
+.player-controls__btn:hover {
+  color: var(--text);
+}
+
+.player-controls__btn:active {
+  transform: scale(0.92);
+}
+
+.player-controls__btn--main {
+  width: 56px;
+  height: 56px;
+  color: #000;
+  background: var(--text);
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.player-controls__btn--main:hover {
+  color: #000;
+  opacity: 0.85;
+}

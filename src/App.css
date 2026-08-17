@@ -1,0 +1,108 @@
+.app {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 36px;
+}
+
+.app__ambient {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.app__ambient::before {
+  content: '';
+  position: absolute;
+  top: -25%;
+  left: 50%;
+  width: 68vmax;
+  height: 68vmax;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background-color: var(--track-accent, #3a3a3c);
+  filter: blur(150px);
+  opacity: 0.32;
+  transition: background-color 1s var(--ease);
+}
+
+.app__eyebrow {
+  font-family: var(--font-text);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--text-tertiary);
+}
+
+.app__yt-player {
+  position: fixed;
+  left: -9999px;
+  top: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.app__now-playing {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  text-align: center;
+}
+
+.app__now-playing-title {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.app__now-playing-artist {
+  font-family: var(--font-text);
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.app__error {
+  width: 100%;
+  padding: 10px 16px;
+  border-radius: var(--radius-s);
+  background: rgba(255, 69, 58, 0.12);
+  border: 1px solid rgba(255, 69, 58, 0.24);
+  color: #ff8a80;
+  font-size: 0.82rem;
+  text-align: center;
+  margin: 0;
+}
+
+.app__controls {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+.app__playlist {
+  width: 100%;
+}
+
+.app__playlist-title {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--text-tertiary);
+  margin: 0 4px 10px;
+}
